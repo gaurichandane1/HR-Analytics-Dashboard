@@ -69,4 +69,4 @@ hr-analytics-powerbi/
 3. If Power BI asks for the data source, point it to `data/WA_Fn-UseC_-HR-Employee-Attrition.csv`.
 
 ## Author
-**Ashish** | GitHub: [Ashish127-droid](https://github.com/Ashish127-droid)
+**Gauri Ashok Chandane** | GitHub: [gaurichandane1](https://github.com/gaurichandane1)
